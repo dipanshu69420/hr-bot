@@ -1,0 +1,1227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TalentIQ — HR Assistant</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0a0b0d;
+    --surface: #111318;
+    --surface2: #181c23;
+    --surface3: #1e2330;
+    --border: #252b38;
+    --border2: #2e3547;
+    --accent: #e8b84b;
+    --accent2: #f5d07a;
+    --text: #e8eaf0;
+    --text2: #8b93a8;
+    --text3: #5a6275;
+    --green: #3ecf8e;
+    --blue: #4f9cf0;
+    --red: #f07070;
+    --candidate: #3ecf8e;
+    --recruiter: #4f9cf0;
+    --manager: #c87af5;
+    --radius: 12px;
+    --radius-lg: 18px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: 'Instrument Sans', sans-serif;
+    height: 100dvh;
+    display: flex;
+    overflow: hidden;
+  }
+
+  /* ── SIDEBAR ── */
+  .sidebar {
+    width: 280px;
+    min-width: 280px;
+    background: var(--surface);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  .logo {
+    padding: 24px 24px 20px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .logo-wordmark {
+    font-family: 'DM Serif Display', serif;
+    font-size: 22px;
+    color: var(--text);
+    letter-spacing: -0.3px;
+    line-height: 1;
+  }
+
+  .logo-sub {
+    font-family: 'DM Mono', monospace;
+    font-size: 10px;
+    color: var(--text3);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-top: 4px;
+  }
+
+  .role-section {
+    padding: 20px 16px 16px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--text3);
+    margin-bottom: 10px;
+    padding: 0 8px;
+  }
+
+  .role-btn {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: 1px solid transparent;
+    background: transparent;
+    color: var(--text2);
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 13.5px;
+    font-weight: 500;
+    cursor: pointer;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 4px;
+    transition: all 0.15s;
+  }
+
+  .role-btn:hover { background: var(--surface2); color: var(--text); }
+
+  .role-btn.active[data-role="candidate"] {
+    background: rgba(62,207,142,0.1);
+    border-color: rgba(62,207,142,0.25);
+    color: var(--candidate);
+  }
+  .role-btn.active[data-role="recruiter"] {
+    background: rgba(79,156,240,0.1);
+    border-color: rgba(79,156,240,0.25);
+    color: var(--recruiter);
+  }
+  .role-btn.active[data-role="hiring_manager"] {
+    background: rgba(200,122,245,0.1);
+    border-color: rgba(200,122,245,0.25);
+    color: var(--manager);
+  }
+
+  .role-dot {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    flex-shrink: 0;
+  }
+  [data-role="candidate"] .role-dot { background: var(--candidate); }
+  [data-role="recruiter"] .role-dot { background: var(--recruiter); }
+  [data-role="hiring_manager"] .role-dot { background: var(--manager); }
+
+  .prompts-section {
+    flex: 1;
+    overflow-y: auto;
+    padding: 16px;
+  }
+
+  .prompts-section::-webkit-scrollbar { width: 4px; }
+  .prompts-section::-webkit-scrollbar-track { background: transparent; }
+  .prompts-section::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
+
+  .prompt-group { margin-bottom: 20px; }
+
+  .prompt-group-title {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    color: var(--text3);
+    margin-bottom: 8px;
+    padding: 0 4px;
+  }
+
+  .prompt-chip {
+    display: block;
+    width: 100%;
+    padding: 8px 10px;
+    border-radius: 7px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text2);
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 12.5px;
+    cursor: pointer;
+    text-align: left;
+    margin-bottom: 5px;
+    line-height: 1.4;
+    transition: all 0.15s;
+  }
+
+  .prompt-chip:hover {
+    background: var(--surface2);
+    border-color: var(--border2);
+    color: var(--text);
+  }
+
+  .sidebar-footer {
+    padding: 16px;
+    border-top: 1px solid var(--border);
+  }
+
+  .api-url-input {
+    width: 100%;
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    border-radius: 7px;
+    color: var(--text2);
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    padding: 8px 10px;
+    outline: none;
+    transition: border-color 0.15s;
+  }
+
+  .api-url-input:focus {
+    border-color: var(--accent);
+    color: var(--text);
+  }
+
+  .url-label {
+    font-size: 10px;
+    color: var(--text3);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    font-weight: 600;
+  }
+
+  /* ── MAIN CHAT ── */
+  .main {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 28px;
+    border-bottom: 1px solid var(--border);
+    background: var(--surface);
+    flex-shrink: 0;
+  }
+
+  .topbar-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .role-badge {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+  }
+
+  .role-badge.candidate { background: rgba(62,207,142,0.12); color: var(--candidate); }
+  .role-badge.recruiter { background: rgba(79,156,240,0.12); color: var(--recruiter); }
+  .role-badge.hiring_manager { background: rgba(200,122,245,0.12); color: var(--manager); }
+
+  .session-id {
+    font-family: 'DM Mono', monospace;
+    font-size: 11px;
+    color: var(--text3);
+  }
+
+  .topbar-actions {
+    display: flex;
+    gap: 8px;
+  }
+
+  .icon-btn {
+    width: 34px; height: 34px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    background: transparent;
+    color: var(--text3);
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px;
+    transition: all 0.15s;
+  }
+  .icon-btn:hover { background: var(--surface2); color: var(--text2); border-color: var(--border2); }
+
+  /* ── MESSAGES ── */
+  .messages-wrap {
+    flex: 1;
+    overflow-y: auto;
+    padding: 32px 0;
+    scroll-behavior: smooth;
+  }
+
+  .messages-wrap::-webkit-scrollbar { width: 5px; }
+  .messages-wrap::-webkit-scrollbar-track { background: transparent; }
+  .messages-wrap::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 3px; }
+
+  .messages-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 28px;
+  }
+
+  /* Empty state */
+  .empty-state {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 55vh;
+    text-align: center;
+  }
+
+  .empty-icon {
+    width: 64px; height: 64px;
+    border-radius: 16px;
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+  }
+
+  .empty-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 26px;
+    color: var(--text);
+    margin-bottom: 10px;
+    letter-spacing: -0.3px;
+  }
+
+  .empty-sub {
+    font-size: 14px;
+    color: var(--text3);
+    line-height: 1.6;
+    max-width: 380px;
+  }
+
+  .stat-row {
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+  }
+
+  .stat-pill {
+    padding: 6px 14px;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background: var(--surface2);
+    font-size: 12px;
+    color: var(--text2);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .stat-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--green); }
+
+  /* Messages */
+  .message {
+    display: flex;
+    gap: 14px;
+    margin-bottom: 24px;
+    animation: fadeSlide 0.25s ease;
+  }
+
+  @keyframes fadeSlide {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .message.user { flex-direction: row-reverse; }
+
+  .avatar {
+    width: 34px; height: 34px;
+    border-radius: 10px;
+    flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+  }
+
+  .avatar.user-av {
+    background: var(--accent);
+    color: #1a1200;
+    font-family: 'DM Serif Display', serif;
+    font-size: 16px;
+  }
+
+  .avatar.bot-av {
+    background: var(--surface3);
+    border: 1px solid var(--border2);
+    color: var(--text2);
+    font-size: 16px;
+  }
+
+  .bubble-wrap { max-width: calc(100% - 50px); }
+
+  .bubble {
+    padding: 14px 18px;
+    border-radius: var(--radius-lg);
+    font-size: 14px;
+    line-height: 1.7;
+    word-break: break-word;
+  }
+
+  .message.user .bubble {
+    background: var(--surface3);
+    border: 1px solid var(--border2);
+    border-top-right-radius: 4px;
+    color: var(--text);
+  }
+
+  .message.bot .bubble {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-top-left-radius: 4px;
+    color: var(--text);
+  }
+
+  .bubble strong { color: var(--accent2); font-weight: 600; }
+  .bubble em { color: var(--text2); font-style: italic; }
+  .bubble code {
+    background: var(--surface3);
+    border: 1px solid var(--border2);
+    border-radius: 5px;
+    padding: 1px 6px;
+    font-family: 'DM Mono', monospace;
+    font-size: 12px;
+    color: var(--accent2);
+  }
+
+  .bubble ul, .bubble ol {
+    padding-left: 18px;
+    margin: 6px 0;
+  }
+  .bubble li { margin-bottom: 4px; }
+
+  .meta-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+    padding: 0 4px;
+  }
+
+  .meta-time {
+    font-size: 11px;
+    color: var(--text3);
+    font-family: 'DM Mono', monospace;
+  }
+
+  .intent-tag {
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 10px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    font-family: 'DM Mono', monospace;
+  }
+
+  .intent-tag.rag_lookup { background: rgba(79,156,240,0.12); color: var(--blue); }
+  .intent-tag.live_data { background: rgba(62,207,142,0.12); color: var(--green); }
+  .intent-tag.hybrid { background: rgba(232,184,75,0.12); color: var(--accent); }
+  .intent-tag.general { background: rgba(138,147,168,0.1); color: var(--text3); }
+
+  .sources-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-top: 8px;
+  }
+
+  .source-chip {
+    font-size: 10.5px;
+    padding: 3px 9px;
+    border-radius: 5px;
+    background: var(--surface3);
+    border: 1px solid var(--border2);
+    color: var(--text3);
+    font-family: 'DM Mono', monospace;
+    cursor: default;
+  }
+
+  /* Typing indicator */
+  .typing-bubble {
+    padding: 14px 18px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+    border-top-left-radius: 4px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+  }
+
+  .typing-dot {
+    width: 6px; height: 6px;
+    background: var(--text3);
+    border-radius: 50%;
+    animation: typingBounce 1.2s infinite;
+  }
+  .typing-dot:nth-child(2) { animation-delay: 0.2s; }
+  .typing-dot:nth-child(3) { animation-delay: 0.4s; }
+
+  @keyframes typingBounce {
+    0%, 60%, 100% { transform: translateY(0); opacity: 0.4; }
+    30% { transform: translateY(-5px); opacity: 1; }
+  }
+
+  /* Error bubble */
+  .error-bubble {
+    padding: 10px 14px;
+    border-radius: 9px;
+    background: rgba(240,112,112,0.08);
+    border: 1px solid rgba(240,112,112,0.2);
+    color: var(--red);
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    max-width: 420px;
+    margin: 8px 0;
+  }
+
+  /* ── INPUT AREA ── */
+  .input-area {
+    flex-shrink: 0;
+    border-top: 1px solid var(--border);
+    background: var(--surface);
+    padding: 16px 28px 20px;
+  }
+
+  .input-inner {
+    max-width: 760px;
+    margin: 0 auto;
+    position: relative;
+  }
+
+  .input-box {
+    width: 100%;
+    background: var(--surface2);
+    border: 1px solid var(--border2);
+    border-radius: var(--radius-lg);
+    padding: 14px 56px 14px 18px;
+    color: var(--text);
+    font-family: 'Instrument Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.5;
+    outline: none;
+    resize: none;
+    min-height: 52px;
+    max-height: 180px;
+    transition: border-color 0.2s;
+  }
+
+  .input-box::placeholder { color: var(--text3); }
+  .input-box:focus { border-color: var(--accent); }
+
+  .send-btn {
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    width: 34px; height: 34px;
+    border-radius: 9px;
+    border: none;
+    background: var(--accent);
+    color: #1a1200;
+    cursor: pointer;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 15px;
+    transition: all 0.15s;
+    font-weight: 700;
+  }
+
+  .send-btn:hover { background: var(--accent2); transform: scale(1.05); }
+  .send-btn:disabled { background: var(--surface3); color: var(--text3); cursor: not-allowed; transform: none; }
+
+  .input-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 8px;
+    padding: 0 4px;
+  }
+
+  .input-hint {
+    font-size: 11px;
+    color: var(--text3);
+  }
+
+  .stream-toggle {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11.5px;
+    color: var(--text3);
+    cursor: pointer;
+    user-select: none;
+  }
+
+  .toggle-switch {
+    width: 30px; height: 16px;
+    border-radius: 8px;
+    background: var(--border2);
+    position: relative;
+    transition: background 0.2s;
+  }
+
+  .toggle-switch.on { background: var(--accent); }
+
+  .toggle-knob {
+    position: absolute;
+    top: 2px; left: 2px;
+    width: 12px; height: 12px;
+    background: white;
+    border-radius: 50%;
+    transition: left 0.2s;
+  }
+
+  .toggle-switch.on .toggle-knob { left: 16px; }
+
+  /* ── STATUS BAR ── */
+  .status-bar {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 28px;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    font-size: 11px;
+    color: var(--text3);
+    font-family: 'DM Mono', monospace;
+  }
+
+  .status-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: var(--green);
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.4; }
+  }
+
+  .status-sep { color: var(--border2); }
+
+  /* Responsive */
+  @media (max-width: 768px) {
+    .sidebar { display: none; }
+    .messages-inner { padding: 0 16px; }
+    .input-area { padding: 12px 16px 16px; }
+    .topbar { padding: 12px 16px; }
+    .status-bar { padding: 5px 16px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <div class="logo">
+    <div class="logo-wordmark">TalentIQ</div>
+    <div class="logo-sub">HR Assistant · v1.0</div>
+  </div>
+
+  <div class="role-section">
+    <div class="section-label">Active Role</div>
+    <button class="role-btn active" data-role="candidate" onclick="setRole('candidate', this)">
+      <span class="role-dot"></span> Candidate
+    </button>
+    <button class="role-btn" data-role="recruiter" onclick="setRole('recruiter', this)">
+      <span class="role-dot"></span> Recruiter
+    </button>
+    <button class="role-btn" data-role="hiring_manager" onclick="setRole('hiring_manager', this)">
+      <span class="role-dot"></span> Hiring Manager
+    </button>
+  </div>
+
+  <div class="prompts-section" id="promptsSection">
+    <!-- populated by JS based on role -->
+  </div>
+
+  <div class="sidebar-footer">
+    <div class="url-label">API Endpoint</div>
+    <input class="api-url-input" type="text" id="apiUrl" value="http://127.0.0.1:8000" placeholder="http://127.0.0.1:8080" />
+  </div>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+  <div class="status-bar">
+    <span class="status-dot"></span>
+    <span id="statusText">Connected to 127.0.0.1:8000</span>
+    <span class="status-sep">·</span>
+    <span id="sessionIdDisplay">session: loading…</span>
+    <span class="status-sep">·</span>
+    <span id="modelDisplay">gemini-2.5-flash</span>
+  </div>
+
+  <div class="topbar">
+    <div class="topbar-left">
+      <div class="role-badge candidate" id="roleBadge">
+        <span>●</span> Candidate
+      </div>
+      <span class="session-id" id="topbarSessionId"></span>
+    </div>
+    <div class="topbar-actions">
+      <button class="icon-btn" title="Clear conversation" onclick="clearChat()">⟳</button>
+      <button class="icon-btn" title="New session" onclick="newSession()">＋</button>
+      <button class="icon-btn" title="Open careers page" onclick="window.open('https://careers.company.com','_blank')">🌐</button>
+    </div>
+  </div>
+
+  <div class="messages-wrap" id="messagesWrap">
+    <div class="messages-inner" id="messagesInner">
+      <div class="empty-state" id="emptyState">
+        <div class="empty-icon">🤖</div>
+        <div class="empty-title">Ask me anything</div>
+        <div class="empty-sub">I'm your HR assistant — I can help with job discovery, application tracking, interview prep, salary benchmarks, and more.</div>
+        <div class="stat-row">
+          <div class="stat-pill"><span class="stat-dot"></span> RAG ready</div>
+          <div class="stat-pill">19 capabilities</div>
+          <div class="stat-pill">3 user roles</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="input-area">
+    <div class="input-inner">
+      <textarea
+        class="input-box"
+        id="inputBox"
+        placeholder="Ask about open roles, application status, interview prep…"
+        rows="1"
+        onkeydown="handleKey(event)"
+        oninput="autoResize(this)"
+      ></textarea>
+      <button class="send-btn" id="sendBtn" onclick="sendMessage()" title="Send (Enter)">↑</button>
+    </div>
+    <!-- candidate-specific controls -->
+    <div class="apply-controls" style="padding:8px 16px;display:flex;gap:8px;flex-wrap:wrap;">
+      <input type="email" id="appEmail" placeholder="your email" style="flex:1;min-width:140px;padding:6px;border-radius:6px;border:1px solid var(--border2);background:var(--surface2);color:var(--text);font-size:12px;">
+      <input type="file" id="resumeFile" accept=".txt,.pdf,.doc,.docx" style="flex:2;">
+      <button class="send-btn" onclick="applyWithFile()" title="Apply with resume" style="padding:6px 12px;font-size:12px;">📄 Upload & Apply</button>
+    </div>
+    <div class="input-footer">
+      <span class="input-hint">Enter to send · Shift+Enter for new line</span>
+      <label class="stream-toggle" onclick="toggleStream()">
+        <div class="toggle-switch" id="streamToggle">
+          <div class="toggle-knob"></div>
+        </div>
+        Stream
+      </label>
+      <!-- email notifications toggle (UI only) -->
+      <label class="stream-toggle" style="margin-left:12px;" onclick="toggleEmailNotify()">
+        <div class="toggle-switch" id="emailToggle">
+          <div class="toggle-knob"></div>
+        </div>
+        Notify
+      </label>
+      <!-- toggles whether the backend should send a confirmation email to the
+           candidate after an application is processed; state is included in the
+           /chat request payload -->
+    </div>
+  </div>
+</main>
+
+<script>
+// ── State ──────────────────────────────────────────
+let currentRole = 'candidate';
+let sessionId = genId();
+let isStreaming = false;
+let isLoading = false;
+let messageCount = 0;
+
+// ── Suggested Prompts by Role ──────────────────────
+const PROMPTS = {
+  candidate: [
+    { group: "Job Discovery", items: [
+      "What engineering roles are open right now?",
+      "Are there any remote product management jobs?",
+      "Show me entry-level data science positions",
+    ]},
+    { group: "Application", items: [
+      "What's the status of my application for john@example.com?",
+      "How do I apply for the Senior Backend role?",
+      "I want to apply and upload my resume for the Senior Software Engineer position.",
+      "What documents do I need to submit?",
+    ]},
+    { group: "Interview Prep", items: [
+      "What questions should I expect for a system design round?",
+      "How do I prepare for a data engineering interview?",
+      "What's the interview process like here?",
+    ]},
+    { group: "Salary & Culture", items: [
+      "What's the salary range for a Senior SWE?",
+      "What are the remote work policies?",
+      "What benefits does the company offer?",
+    ]},
+  ],
+  recruiter: [
+    { group: "Pipeline", items: [
+      "Show me the pipeline for the Senior DevOps role",
+      "How many candidates are in the final round for Job 1234?",
+      "Who's stuck in the screening stage?",
+    ]},
+    { group: "JD Creation", items: [
+      "Help me write a JD for a Staff Data Engineer",
+      "Is this job description clear and inclusive?",
+      "Add a growth opportunities section to this JD",
+    ]},
+    { group: "Compliance", items: [
+      "What's the background check policy?",
+      "How many rounds are allowed before an offer?",
+      "What's the diversity hiring process?",
+    ]},
+    { group: "Screening", items: [
+      "What should I look for when screening PMs?",
+      "Which screening criteria are mandatory for ML roles?",
+    ]},
+  ],
+  hiring_manager: [
+    { group: "Role Definition", items: [
+      "Define the scope for Staff vs Principal Engineer",
+      "What competencies should a senior PM have?",
+      "Help me write leveling criteria for L5 engineers",
+    ]},
+    { group: "Compensation", items: [
+      "What's the market rate for a Principal ML Engineer?",
+      "Is $180K competitive for a Staff SWE in the US?",
+      "What's the difference in comp between L5 and L6?",
+    ]},
+    { group: "Pipeline & Offers", items: [
+      "How many candidates are interviewing for my open roles?",
+      "Should I offer L5 or L6 for this candidate?",
+      "What rubric should I use for system design evaluation?",
+    ]},
+  ],
+};
+
+// ── Init ────────────────────────────────────────────
+function genId() {
+  return Math.random().toString(36).substring(2, 10);
+}
+
+function init() {
+  updateSessionDisplay();
+  renderPrompts();
+}
+
+function updateSessionDisplay() {
+  document.getElementById('sessionIdDisplay').textContent = `session: ${sessionId}`;
+  document.getElementById('topbarSessionId').textContent = sessionId;
+}
+
+function renderPrompts() {
+  const groups = PROMPTS[currentRole] || [];
+  const container = document.getElementById('promptsSection');
+  container.innerHTML = `<div class="section-label">Try asking…</div>` +
+    groups.map(g => `
+      <div class="prompt-group">
+        <div class="prompt-group-title">${g.group}</div>
+        ${g.items.map(p =>
+          `<button class="prompt-chip" onclick="usePrompt(this.textContent)">${p}</button>`
+        ).join('')}
+      </div>
+    `).join('');
+}
+
+// ── Role ────────────────────────────────────────────
+function setRole(role, btn) {
+  currentRole = role;
+  document.querySelectorAll('.role-btn').forEach(b => b.classList.remove('active'));
+  btn.classList.add('active');
+
+  const badge = document.getElementById('roleBadge');
+  badge.className = `role-badge ${role}`;
+  const labels = { candidate: 'Candidate', recruiter: 'Recruiter', hiring_manager: 'Hiring Manager' };
+  badge.innerHTML = `<span>●</span> ${labels[role]}`;
+
+  renderPrompts();
+}
+
+// ── Session ──────────────────────────────────────────
+function newSession() {
+  sessionId = genId();
+  updateSessionDisplay();
+  clearChat();
+}
+
+function clearChat() {
+  messageCount = 0;
+  document.getElementById('messagesInner').innerHTML = `
+    <div class="empty-state" id="emptyState">
+      <div class="empty-icon">🤖</div>
+      <div class="empty-title">Ask me anything</div>
+      <div class="empty-sub">I'm your HR assistant — I can help with job discovery, application tracking, interview prep, salary benchmarks, and more.</div>
+      <div class="stat-row">
+        <div class="stat-pill"><span class="stat-dot"></span> RAG ready</div>
+        <div class="stat-pill">19 capabilities</div>
+        <div class="stat-pill">3 user roles</div>
+      </div>
+    </div>`;
+}
+
+// ── Input ────────────────────────────────────────────
+function autoResize(el) {
+  el.style.height = 'auto';
+  el.style.height = Math.min(el.scrollHeight, 180) + 'px';
+}
+
+function handleKey(e) {
+  if (e.key === 'Enter' && !e.shiftKey) {
+    e.preventDefault();
+    sendMessage();
+  }
+}
+
+function usePrompt(text) {
+  const box = document.getElementById('inputBox');
+  box.value = text;
+  autoResize(box);
+  box.focus();
+}
+
+function toggleStream() {
+  isStreaming = !isStreaming;
+  const t = document.getElementById('streamToggle');
+  t.classList.toggle('on', isStreaming);
+}
+
+let emailNotify = false;
+function toggleEmailNotify() {
+  emailNotify = !emailNotify;
+  const t = document.getElementById('emailToggle');
+  t.classList.toggle('on', emailNotify);
+  // future: send emailNotify flag to backend
+}
+
+async function applyWithFile() {
+  const email = document.getElementById('appEmail').value.trim();
+  if (!email) {
+    alert('Please enter your email.');
+    return;
+  }
+  const fileInput = document.getElementById('resumeFile');
+  if (!fileInput.files.length) {
+    alert('Please select a resume file.');
+    return;
+  }
+  const file = fileInput.files[0];
+  let text = '';
+  try {
+    // only try to read text files
+    text = await file.text();
+  } catch (e) {
+    text = '<binary file - contents not displayed>'; 
+  }
+  // construct a message that the LLM/candidate tools understand
+  const msg = `I would like to apply for a position (job ID or title). Email: ${email}. Resume: ${text}`;
+  document.getElementById('inputBox').value = msg;
+  autoResize(document.getElementById('inputBox'));
+  sendMessage();
+}
+
+// ── Send ─────────────────────────────────────────────
+async function sendMessage() {
+  const box = document.getElementById('inputBox');
+  const text = box.value.trim();
+  if (!text || isLoading) return;
+
+  // Remove empty state
+  const empty = document.getElementById('emptyState');
+  if (empty) empty.remove();
+
+  // Add user message
+  appendMessage('user', text);
+  box.value = '';
+  box.style.height = 'auto';
+  messageCount++;
+
+  const apiUrl = document.getElementById('apiUrl').value.replace(/\/$/, '');
+  setLoading(true);
+
+  if (isStreaming) {
+    await sendStreaming(text, apiUrl);
+  } else {
+    await sendStandard(text, apiUrl);
+  }
+}
+
+async function sendStandard(text, apiUrl) {
+  const typingId = showTyping();
+
+  try {
+    const res = await fetch(`${apiUrl}/chat`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer dev-token' },
+      body: JSON.stringify({
+        message: text,
+        session_id: sessionId,
+        user_role: currentRole,
+        stream: false,
+        email_notify: emailNotify,
+      }),
+    });
+
+    removeTyping(typingId);
+
+    if (!res.ok) {
+      const err = await res.json().catch(() => ({}));
+      appendError(`API error ${res.status}: ${err.detail || 'Unknown error'}`);
+      return;
+    }
+
+    const data = await res.json();
+    appendMessage('bot', data.response, {
+      intent: data.intent,
+      sources: data.sources,
+      latency: data.latency_ms,
+    });
+
+    if (data.session_id) {
+      sessionId = data.session_id;
+      updateSessionDisplay();
+    }
+
+  } catch (e) {
+    removeTyping(typingId);
+    appendError(`Could not reach ${apiUrl}. Is the server running?`);
+  } finally {
+    setLoading(false);
+  }
+}
+
+async function sendStreaming(text, apiUrl) {
+  const botMsgId = 'bot-' + genId();
+  appendStreamMessage(botMsgId);
+
+  try {
+    const res = await fetch(`${apiUrl}/chat/stream`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json', 'Authorization': 'Bearer dev-token' },
+      body: JSON.stringify({
+        message: text,
+        session_id: sessionId,
+        user_role: currentRole,
+        stream: true,
+        email_notify: emailNotify,
+      }),
+    });
+
+    if (!res.ok) {
+      updateStreamMessage(botMsgId, `Error ${res.status}`);
+      return;
+    }
+
+    const reader = res.body.getReader();
+    const decoder = new TextDecoder();
+    let buffer = '';
+    let fullContent = '';
+
+    while (true) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      buffer += decoder.decode(value, { stream: true });
+      const lines = buffer.split('\n');
+      buffer = lines.pop();
+
+      for (const line of lines) {
+        if (line.startsWith('data: ')) {
+          try {
+            const data = JSON.parse(line.slice(6));
+            if (data.content) {
+              fullContent += data.content;
+              updateStreamMessage(botMsgId, fullContent);
+            }
+            if (data.done) {
+              finalizeStreamMessage(botMsgId);
+            }
+          } catch {}
+        }
+      }
+    }
+
+  } catch (e) {
+    updateStreamMessage(botMsgId, `Connection failed: ${e.message}`);
+  } finally {
+    setLoading(false);
+  }
+}
+
+// ── DOM helpers ──────────────────────────────────────
+function appendMessage(role, content, meta = {}) {
+  const wrap = document.getElementById('messagesInner');
+  const isUser = role === 'user';
+  const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+
+  const formatted = formatMarkdown(content);
+
+  let metaHtml = `<div class="meta-row"><span class="meta-time">${time}</span>`;
+  if (meta.intent) metaHtml += `<span class="intent-tag ${meta.intent}">${meta.intent}</span>`;
+  if (meta.latency) metaHtml += `<span class="meta-time">${meta.latency}ms</span>`;
+  metaHtml += `</div>`;
+
+  let sourcesHtml = '';
+  if (meta.sources && meta.sources.length) {
+    sourcesHtml = `<div class="sources-row">${meta.sources.map(s =>
+      `<span class="source-chip">📄 ${s}</span>`
+    ).join('')}</div>`;
+  }
+
+  const div = document.createElement('div');
+  div.className = `message ${isUser ? 'user' : 'bot'}`;
+  div.innerHTML = `
+    <div class="avatar ${isUser ? 'user-av' : 'bot-av'}">${isUser ? 'U' : '🤖'}</div>
+    <div class="bubble-wrap">
+      <div class="bubble">${formatted}</div>
+      ${!isUser ? metaHtml + sourcesHtml : ''}
+    </div>`;
+  wrap.appendChild(div);
+  scrollToBottom();
+}
+
+function formatMarkdown(text) {
+  if (!text) return '';
+  return text
+    .replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;')
+    .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+    .replace(/\*(.+?)\*/g, '<em>$1</em>')
+    .replace(/`([^`]+)`/g, '<code>$1</code>')
+    .replace(/^• (.+)$/gm, '<li>$1</li>')
+    .replace(/^- (.+)$/gm, '<li>$1</li>')
+    .replace(/(<li>.*<\/li>\n?)+/g, m => `<ul>${m}</ul>`)
+    .replace(/\n\n/g, '</p><p>')
+    .replace(/\n/g, '<br>')
+    .replace(/^(.+)$/, '<p>$1</p>');
+}
+
+function showTyping() {
+  const id = 'typing-' + genId();
+  const wrap = document.getElementById('messagesInner');
+  const div = document.createElement('div');
+  div.className = 'message bot';
+  div.id = id;
+  div.innerHTML = `
+    <div class="avatar bot-av">🤖</div>
+    <div class="bubble-wrap">
+      <div class="typing-bubble">
+        <div class="typing-dot"></div>
+        <div class="typing-dot"></div>
+        <div class="typing-dot"></div>
+      </div>
+    </div>`;
+  wrap.appendChild(div);
+  scrollToBottom();
+  return id;
+}
+
+function removeTyping(id) {
+  const el = document.getElementById(id);
+  if (el) el.remove();
+}
+
+function appendStreamMessage(id) {
+  const wrap = document.getElementById('messagesInner');
+  const div = document.createElement('div');
+  div.className = 'message bot';
+  div.id = id;
+  div.innerHTML = `
+    <div class="avatar bot-av">🤖</div>
+    <div class="bubble-wrap">
+      <div class="bubble" id="bubble-${id}">
+        <div class="typing-bubble">
+          <div class="typing-dot"></div>
+          <div class="typing-dot"></div>
+          <div class="typing-dot"></div>
+        </div>
+      </div>
+    </div>`;
+  wrap.appendChild(div);
+  scrollToBottom();
+}
+
+function updateStreamMessage(id, content) {
+  const bubble = document.getElementById(`bubble-${id}`);
+  if (bubble) {
+    bubble.innerHTML = formatMarkdown(content) + '<span style="opacity:0.4;animation:typingBounce 1s infinite">▌</span>';
+    scrollToBottom();
+  }
+}
+
+function finalizeStreamMessage(id) {
+  const bubble = document.getElementById(`bubble-${id}`);
+  if (bubble) {
+    const content = bubble.innerHTML.replace(/<span[^>]*>▌<\/span>/, '');
+    bubble.innerHTML = content;
+    const time = new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });
+    const msgWrap = document.getElementById(id).querySelector('.bubble-wrap');
+    msgWrap.innerHTML += `<div class="meta-row"><span class="meta-time">${time}</span><span class="intent-tag general">streamed</span></div>`;
+  }
+}
+
+function appendError(msg) {
+  const wrap = document.getElementById('messagesInner');
+  const div = document.createElement('div');
+  div.innerHTML = `<div class="error-bubble">⚠️ ${msg}</div>`;
+  wrap.appendChild(div);
+  scrollToBottom();
+}
+
+function setLoading(val) {
+  isLoading = val;
+  document.getElementById('sendBtn').disabled = val;
+  document.getElementById('statusText').textContent = val ? 'Processing…' : `Connected to ${document.getElementById('apiUrl').value}`;
+}
+
+function scrollToBottom() {
+  const wrap = document.getElementById('messagesWrap');
+  wrap.scrollTop = wrap.scrollHeight;
+}
+
+// ── Boot ─────────────────────────────────────────────
+init();
+</script>
+</body>
+</html>

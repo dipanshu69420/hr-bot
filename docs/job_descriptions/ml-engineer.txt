@@ -1,0 +1,77 @@
+JOB TITLE: Machine Learning Engineer — Recommendations & Personalization
+DEPARTMENT: Data & AI
+TEAM: ML Platform
+LOCATION: Remote (India) / Bangalore Office
+EMPLOYMENT TYPE: Full-Time
+LEVEL: MLE-3 (Senior)
+JOB ID: MLE-2024-007
+POSTED DATE: January 2025
+
+═══════════════════════════════════════════════════════
+ABOUT THE ROLE
+═══════════════════════════════════════════════════════
+
+We're looking for an experienced Machine Learning Engineer to build and scale our personalization and recommendation systems. You'll work on models that directly impact user engagement — from content ranking and search relevance to push notification targeting and churn prediction.
+
+You'll bridge the gap between research and production: taking ideas from notebook to serving infrastructure that handles millions of predictions per day.
+
+═══════════════════════════════════════════════════════
+KEY RESPONSIBILITIES
+═══════════════════════════════════════════════════════
+
+• Design, train, evaluate, and deploy ML models for recommendation and ranking
+• Build and maintain ML pipelines (feature engineering, training, evaluation, serving)
+• Develop real-time and batch inference systems on AWS SageMaker
+• Partner with data engineers to build reliable feature stores
+• Establish model monitoring: drift detection, accuracy degradation alerts, A/B comparison
+• Write clean, production-grade Python code with full test coverage
+• Collaborate with product and analytics to define success metrics
+• Review code and mentor junior ML engineers
+
+═══════════════════════════════════════════════════════
+REQUIRED QUALIFICATIONS
+═══════════════════════════════════════════════════════
+
+• 4–7 years of experience building and deploying ML models in production
+• Strong Python skills: NumPy, Pandas, Scikit-learn, PyTorch or TensorFlow
+• Experience with recommendation systems, ranking models, or NLP models
+• Solid understanding of ML concepts: regularization, feature selection, model evaluation, bias-variance
+• Experience with MLOps: model versioning, experiment tracking (MLflow, W&B), CI/CD for ML
+• Hands-on with cloud ML services: AWS SageMaker, Vertex AI, or Azure ML
+• Familiarity with distributed training and large-scale data processing (Spark, Ray)
+• MS or PhD in Computer Science, Statistics, or related quantitative field (or equivalent experience)
+
+═══════════════════════════════════════════════════════
+PREFERRED QUALIFICATIONS
+═══════════════════════════════════════════════════════
+
+• Experience with LLMs, embedding models, or retrieval-augmented generation (RAG)
+• Knowledge of real-time feature serving (Redis, Feast)
+• Familiarity with Kubernetes for ML workload orchestration
+• Published research or open-source ML contributions
+
+═══════════════════════════════════════════════════════
+INTERVIEW PROCESS
+═══════════════════════════════════════════════════════
+
+Round 1: Recruiter screen (30 min)
+Round 2: ML Coding (60 min) — implement a simple ML algorithm from scratch, data manipulation
+Round 3: ML System Design (60 min) — design an end-to-end recommendation system
+Round 4: Past Project Deep Dive (45 min) — walk through your most impactful ML project
+Round 5: Hiring Manager / Culture Fit (30 min)
+
+═══════════════════════════════════════════════════════
+COMPENSATION
+═══════════════════════════════════════════════════════
+
+Base Salary: ₹32,00,000 – ₹45,00,000 per annum
+Performance Bonus: Up to 15%
+ESOPs: Competitive (4-year vest, 1-year cliff)
+
+═══════════════════════════════════════════════════════
+WORK ARRANGEMENT
+═══════════════════════════════════════════════════════
+
+• Fully remote for this role
+• Quarterly team meetups at Bangalore HQ (travel + accommodation covered)
+• Flexible hours — async-first culture

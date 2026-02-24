@@ -1,0 +1,92 @@
+JOB TITLE: Senior Software Engineer — Backend Platform
+DEPARTMENT: Engineering
+TEAM: Platform & Infrastructure
+LOCATION: Bangalore, India / Remote (India)
+EMPLOYMENT TYPE: Full-Time
+LEVEL: L5 (Senior)
+JOB ID: SWE-2024-001
+POSTED DATE: January 2025
+
+═══════════════════════════════════════════════════════
+ABOUT THE ROLE
+═══════════════════════════════════════════════════════
+
+We are looking for a Senior Backend Engineer to join our Platform team. You will design and build the core infrastructure services that power our product — API gateways, data pipelines, microservices, and internal developer tools. You will own large parts of the codebase, mentor junior engineers, and partner with product managers and architects to drive technical decisions.
+
+This is a high-impact role for engineers who want to go beyond writing features and truly shape how the company builds software.
+
+═══════════════════════════════════════════════════════
+KEY RESPONSIBILITIES
+═══════════════════════════════════════════════════════
+
+• Design, build, and maintain high-performance backend services using Python and Go
+• Own the reliability and scalability of 3–5 core platform services (uptime, latency, throughput)
+• Lead technical design reviews and contribute to architecture decisions
+• Write clean, well-tested, and well-documented code; enforce engineering standards
+• Debug complex distributed systems issues (latency spikes, race conditions, data loss)
+• Mentor 2–3 junior engineers through code reviews, pairing sessions, and 1:1s
+• Partner with DevOps/SRE to build CI/CD pipelines, monitoring dashboards, and runbooks
+• Contribute to roadmap planning and quarterly OKR definition
+
+═══════════════════════════════════════════════════════
+REQUIRED QUALIFICATIONS
+═══════════════════════════════════════════════════════
+
+• 5–8 years of professional software engineering experience
+• Strong proficiency in Python (FastAPI, asyncio, SQLAlchemy) and/or Go
+• Deep understanding of distributed systems: CAP theorem, eventual consistency, idempotency
+• Experience building and operating REST and gRPC APIs at scale (10k+ RPS)
+• Solid knowledge of relational databases (PostgreSQL preferred) and query optimization
+• Experience with cloud platforms: AWS (EC2, RDS, S3, SQS, Lambda) or GCP
+• Hands-on with Docker and Kubernetes (deployment, scaling, networking)
+• Strong understanding of data structures, algorithms, and system design patterns
+• Excellent written and verbal communication skills
+
+═══════════════════════════════════════════════════════
+PREFERRED QUALIFICATIONS
+═══════════════════════════════════════════════════════
+
+• Experience with event-driven architectures (Kafka, Kinesis, RabbitMQ)
+• Familiarity with Redis, Elasticsearch, or other NoSQL stores
+• Prior experience in a platform/infra team or as a tech lead
+• Open source contributions or personal projects demonstrating engineering depth
+• Experience with observability tooling: Datadog, Grafana, OpenTelemetry
+
+═══════════════════════════════════════════════════════
+INTERVIEW PROCESS
+═══════════════════════════════════════════════════════
+
+Round 1: Recruiter Screen (30 min) — background, motivation, team fit
+Round 2: Technical Phone Screen (60 min) — coding (LeetCode medium, data structures)
+Round 3: System Design (60 min) — design a scalable distributed system
+Round 4: Deep Dive (60 min) — walk through a past project in detail
+Round 5: Hiring Manager Chat (30 min) — team values, growth, expectations
+Decision & Offer: within 5 business days of final round
+
+═══════════════════════════════════════════════════════
+COMPENSATION
+═══════════════════════════════════════════════════════
+
+Base Salary: ₹28,00,000 – ₹38,00,000 per annum
+Performance Bonus: Up to 15% of base
+ESOPs: 4-year vesting schedule with 1-year cliff
+Level: L5 (Senior Engineer)
+
+═══════════════════════════════════════════════════════
+WORK ARRANGEMENT
+═══════════════════════════════════════════════════════
+
+• Hybrid: Bangalore office 3 days/week (Mon, Wed, Thu)
+• Fully remote option for candidates outside Bangalore with quarterly travel
+• Flexible hours — core hours 11am–4pm IST
+• Home office setup stipend: ₹50,000 one-time
+
+═══════════════════════════════════════════════════════
+HOW TO APPLY
+═══════════════════════════════════════════════════════
+
+Apply at: careers.company.com/jobs/SWE-2024-001
+Or email: talent@company.com with subject "SWE-L5 Application – [Your Name]"
+Include: Resume (PDF), GitHub profile, 2-3 sentences on why this role excites you
+
+Referrals: Ask any employee to submit a referral via the HR portal. Referred candidates get priority review within 3 business days.

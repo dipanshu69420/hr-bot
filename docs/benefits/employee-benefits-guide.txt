@@ -1,0 +1,151 @@
+DOCUMENT: Employee Benefits Guide — India
+AUDIENCE: All full-time employees and incoming candidates
+VERSION: 2024-2025
+OWNER: Total Rewards Team
+
+═══════════════════════════════════════════════════════
+HEALTH & WELLNESS BENEFITS
+═══════════════════════════════════════════════════════
+
+MEDICAL INSURANCE
+─────────────────
+Provider: Star Health / HDFC Ergo (company-negotiated group plan)
+Coverage: ₹5,00,000 per year (individual)
+Family floater: ₹10,00,000 covers employee + spouse + 2 children + parents
+
+What's covered:
+• Hospitalisation (in-patient, cashless at 5,000+ network hospitals)
+• Day-care procedures
+• Pre and post-hospitalisation (60 days / 90 days)
+• Maternity: ₹75,000 covered after 9-month waiting period
+• Mental health: OPD therapy covered up to ₹20,000/year (50 sessions)
+• Dental: ₹15,000/year (basic procedures covered)
+• Vision: ₹8,000/year (glasses or contact lenses)
+
+Top-up option: Employees can purchase additional ₹10L–₹50L top-up at group rates.
+Cost to employee: Zero — fully company-paid for employee; family addition at subsidized premium.
+
+TERM LIFE INSURANCE
+────────────────────
+Coverage: 5x annual base salary
+Nominee: Employee-designated
+Cost: Zero — company-paid
+
+ACCIDENTAL DISABILITY COVERAGE
+────────────────────────────────
+Coverage: 5x annual CTC
+Covers temporary and permanent disability due to accidents
+
+MENTAL HEALTH & WELLNESS
+─────────────────────────
+• EAP (Employee Assistance Program): 10 free therapy sessions per year via YourDOST platform
+• Wellness stipend: ₹5,000/year (gym, fitness apps, wellness products)
+• Calm and Headspace subscriptions: Free for all employees
+
+═══════════════════════════════════════════════════════
+FINANCIAL BENEFITS
+═══════════════════════════════════════════════════════
+
+SALARY STRUCTURE
+─────────────────
+• Basic: 40% of CTC
+• HRA: 50% of Basic (for metro-based employees)
+• LTA: 8.33% of Basic (2 trips per year, tax-exempt)
+• Special Allowance: Remainder
+• Professional Tax: Deducted as per state law
+• PF: 12% of Basic (employer contribution)
+• Gratuity: 4.81% of Basic
+
+STOCK OPTIONS (ESOPs)
+──────────────────────
+All full-time employees receive equity at hiring and at promotion.
+• Vesting: 4-year cliff-vest schedule (25% after year 1, monthly thereafter)
+• Strike price: Based on last 409A valuation
+• Exercise window: 3 months after leaving; 10-year window while employed
+• Type: Incentive Stock Options (ISOs) for ESOPs under ESOP plan
+
+FLEXIBLE BENEFITS (FBP) — annual limit ₹50,000
+───────────────────────────────────────────────
+Choose where to allocate:
+• Books & periodicals: Up to ₹5,000/year
+• Internet & phone: Up to ₹24,000/year
+• Food coupons (Sodexo / Zeta): Up to ₹26,400/year
+• Medical reimbursement: Up to ₹15,000/year
+
+PERFORMANCE BONUS
+──────────────────
+• Paid annually in April
+• Target payout: 10–20% of base salary depending on level
+• Determined by: Company performance (50%) + Individual performance (50%)
+• Pro-rated for joiners mid-year (based on months worked)
+
+REFERRAL BONUS
+───────────────
+• L1–L4 hire: ₹25,000
+• L5–L6 hire: ₹50,000
+• L7+ hire: ₹75,000
+• Paid after referred employee completes 3 months (6 months for L7+)
+
+═══════════════════════════════════════════════════════
+WORK-LIFE BENEFITS
+═══════════════════════════════════════════════════════
+
+LEAVE POLICY
+─────────────
+• Earned Leave: 15 days/year
+• Sick Leave: 12 days/year (no documentation required for < 3 days)
+• Casual Leave: 6 days/year
+• Maternity Leave: 26 weeks (fully paid)
+• Paternity Leave: 10 working days (fully paid)
+• Bereavement Leave: 5 days (immediate family)
+• Volunteer Leave: 2 paid days/year (CSR/NGO activities)
+• Sabbatical: Eligible after 4 years of service (up to 3 months unpaid leave)
+
+PARENTAL SUPPORT
+─────────────────
+• Creche allowance: ₹5,000/month for children under 6 years
+• Flexible work arrangements for new parents (up to 6 months post-parental leave)
+• Lactation rooms available at all offices
+
+HOME OFFICE SETUP
+──────────────────
+• One-time stipend: ₹50,000 for desk, chair, monitor, accessories
+• Monthly internet + electricity allowance: ₹3,000
+• Work-from-anywhere: Up to 30 days per year from any location in India
+
+COMMUTE
+────────
+• Bangalore office: Cab reimbursement up to ₹3,000/month OR company shuttle (select routes)
+• Fuel reimbursement for bikers/car owners: ₹2,000/month
+
+═══════════════════════════════════════════════════════
+LEARNING & DEVELOPMENT BENEFITS
+═══════════════════════════════════════════════════════
+
+• Annual learning budget: ₹2,00,000 per employee
+• Conference sponsorship: 1 major conference/year (flight + hotel + ticket)
+• Certification reimbursement: 100% for job-relevant certifications
+• Internal courses: Full access to company's internal LMS
+• Book reimbursement: Up to ₹5,000/year (any books)
+• Coursera / Udemy / O'Reilly: Company subscription (unlimited access)
+
+═══════════════════════════════════════════════════════
+ADDITIONAL PERKS
+═══════════════════════════════════════════════════════
+
+• Catered lunch: Monday–Friday at Bangalore HQ
+• Company-wide retreat: Fully paid annual offsite (3 days)
+• Anniversary gifts: ₹5,000 Amazon voucher at each work anniversary
+• Birthday leave: 1 extra paid day off on your birthday
+• Company swag kit: Sent on Day 1 (laptop bag, t-shirt, notebook)
+• Employee discounts: Partnerships with Cult.fit, Swiggy, Zomato, Amazon (15–30% discounts)
+
+═══════════════════════════════════════════════════════
+HOW TO ENROLL / CLAIM BENEFITS
+═══════════════════════════════════════════════════════
+
+• Insurance enrollment: Via Workday (Benefits module) within 30 days of joining
+• FBP allocation: Done annually in April via HR portal
+• Expense reimbursements: Submit via Concur with receipts within 30 days
+• Learning budget requests: Via LMS portal → Manager approval → Finance release
+• Queries: benefits@company.com or HR Helpdesk on Slack (#hr-helpdesk)

@@ -1,0 +1,78 @@
+JOB TITLE: Product Manager — Growth & Monetization
+DEPARTMENT: Product Management
+TEAM: Growth
+LOCATION: Bangalore, India / Hybrid
+EMPLOYMENT TYPE: Full-Time
+LEVEL: PM2 (Mid-Senior)
+JOB ID: PM-2024-003
+POSTED DATE: January 2025
+
+═══════════════════════════════════════════════════════
+ABOUT THE ROLE
+═══════════════════════════════════════════════════════
+
+We're hiring a Product Manager to own our growth and monetization product surface. You'll define and execute strategies that drive user acquisition, activation, and revenue — working closely with Engineering, Design, Data Science, and Marketing.
+
+This role is ideal for a data-driven PM who is equally comfortable defining product strategy and diving deep into analytics, A/B test results, and conversion funnels.
+
+═══════════════════════════════════════════════════════
+KEY RESPONSIBILITIES
+═══════════════════════════════════════════════════════
+
+• Own the full growth funnel — from landing page to activation to first paid conversion
+• Define and maintain a prioritized product roadmap grounded in data and user research
+• Partner with data science to design and analyze A/B experiments (hypothesis → result → decision)
+• Write detailed PRDs, user stories, and acceptance criteria
+• Collaborate daily with 2 engineering squads (8–10 engineers total)
+• Identify and prioritize monetization opportunities: pricing tiers, upgrade flows, paywalls
+• Present roadmap and results to senior leadership quarterly
+• Define success metrics for every feature shipped; track and report outcomes
+
+═══════════════════════════════════════════════════════
+REQUIRED QUALIFICATIONS
+═══════════════════════════════════════════════════════
+
+• 3–6 years of product management experience, with at least 2 years in a growth or monetization role
+• Strong analytical skills — comfortable writing SQL queries to pull data independently
+• Experience running and analyzing A/B experiments (statistical significance, confidence intervals)
+• Track record of shipping features that measurably improved a core metric
+• Excellent communication — can tailor messages for engineers, designers, and executives
+• Familiarity with product analytics tools: Mixpanel, Amplitude, Heap, or similar
+• Strong understanding of SaaS business models and growth mechanics (PLG, conversion funnels)
+• Degree in Computer Science, Engineering, Business, or equivalent practical experience
+
+═══════════════════════════════════════════════════════
+PREFERRED QUALIFICATIONS
+═══════════════════════════════════════════════════════
+
+• Experience at a B2B SaaS or consumer tech product
+• Prior experience with pricing strategy or revenue optimization
+• Familiarity with Figma for basic wireframing
+• Experience using tools like Looker, Tableau, or Mode for reporting
+
+═══════════════════════════════════════════════════════
+INTERVIEW PROCESS
+═══════════════════════════════════════════════════════
+
+Round 1: Recruiter screen (30 min)
+Round 2: PM Phone Screen — product sense questions (45 min)
+Round 3: Data & Analytical challenge (take-home, 2 hours)
+Round 4: Product Case Study presentation to panel (60 min)
+Round 5: Leadership & Values interview with VP Product (30 min)
+Decision: Within 1 week of final round
+
+═══════════════════════════════════════════════════════
+COMPENSATION
+═══════════════════════════════════════════════════════
+
+Base Salary: ₹24,00,000 – ₹32,00,000 per annum
+Performance Bonus: Up to 12%
+ESOPs: Competitive equity package
+
+═══════════════════════════════════════════════════════
+WORK ARRANGEMENT
+═══════════════════════════════════════════════════════
+
+• Hybrid: 3 days in-office (Bangalore HQ)
+• Flexible on remote for exceptional candidates
+• Travel: Occasional travel to customer sites (~1–2x per quarter)

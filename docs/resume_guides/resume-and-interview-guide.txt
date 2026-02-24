@@ -1,0 +1,177 @@
+DOCUMENT: Resume Tips, Application Guide & Interview Screening Rubrics
+AUDIENCE: Candidates (public) + Recruiters (internal)
+VERSION: 2025.1
+
+═══════════════════════════════════════════════════════
+PART 1: CANDIDATE RESUME GUIDE
+═══════════════════════════════════════════════════════
+
+1.1 WHAT MAKES A STRONG RESUME
+────────────────────────────────
+
+DO:
+• Lead every bullet with a strong action verb (Built, Designed, Reduced, Launched, Owned)
+• Quantify impact wherever possible: "Reduced API latency by 40%" > "Improved API performance"
+• Keep it to 1 page (0–3 years experience) or 2 pages max (3+ years)
+• Tailor your resume to the specific job description — mirror their language
+• Include GitHub, portfolio, or notable OSS contributions
+• For tech roles: List specific versions/tools you've used (Python 3.10, FastAPI, PostgreSQL 15)
+• List your most impactful projects at the top of the experience section
+
+DON'T:
+• Include a photo, date of birth, marital status, or religion (irrelevant and opens bias)
+• Use objective statements ("Seeking a challenging role…") — waste of space
+• List every tool you've ever touched — stick to tools you can speak to deeply
+• Use tables or columns — ATS systems often can't parse them
+• Use PDFs with non-selectable text (scanned documents)
+
+1.2 RESUME FORMAT WE RECOMMEND
+────────────────────────────────
+
+Suggested order:
+1. Name + contact (email, phone, LinkedIn, GitHub)
+2. 2-3 sentence summary (optional but strong if well-written)
+3. Work experience (reverse chronological)
+4. Education
+5. Skills (programming languages, frameworks, tools)
+6. Projects / Open Source (especially for early career)
+7. Certifications (if relevant and recent)
+
+Example strong bullet:
+❌ "Worked on backend services for the platform team"
+✓ "Designed and deployed a distributed rate-limiting service (Go, Redis) that reduced API abuse incidents by 73% and served 50K+ req/sec with p99 latency under 8ms"
+
+1.3 COVER LETTER TIPS
+──────────────────────
+
+We read cover letters — especially for PM, design, and leadership roles.
+
+A strong cover letter:
+• Opens with a specific reason why YOU want THIS company + role (not generic)
+• Connects 1–2 past experiences directly to the role's requirements
+• Demonstrates you understand our product (you've actually used it)
+• Is under 300 words
+• Ends with a clear, confident closing — not "I hope to hear from you soon"
+
+1.4 WHAT TO INCLUDE IN YOUR APPLICATION
+────────────────────────────────────────
+
+Required for all roles:
+□ Resume (PDF, max 5MB)
+□ LinkedIn profile URL
+
+Strongly recommended:
+□ GitHub profile (for Engineering/Data Science roles)
+□ Portfolio URL (for Design/PM roles)
+□ 2–3 sentence "why us" statement
+
+DO NOT send: salary slips, certificates, or references at application stage.
+
+═══════════════════════════════════════════════════════
+PART 2: INTERVIEW PREPARATION GUIDE
+═══════════════════════════════════════════════════════
+
+2.1 ENGINEERING INTERVIEWS
+────────────────────────────
+
+Coding Round:
+• Difficulty: LeetCode Medium (most roles), Hard (for L6+ and infra roles)
+• Topics: Arrays, trees, graphs, dynamic programming, hash maps, two pointers
+• Format: 1–2 problems in 60 minutes (CoderPad or similar)
+• Tips: Think out loud. Start with brute force, then optimize. Ask clarifying questions.
+
+System Design Round (L4+):
+• You'll be asked to design a real-world system: "Design Twitter DM", "Design a rate limiter"
+• Evaluation criteria: Requirements gathering, capacity estimation, component design, trade-offs
+• Tips: Always start with clarifying functional and non-functional requirements
+  Common NFRs to discuss: Latency, throughput, availability, consistency, scalability
+
+Past Project Deep Dive:
+• Pick your most impactful project (ideally production, measurable results)
+• Be ready to explain: Problem → Approach → Trade-offs → Result → Lessons
+• Common questions: "What would you do differently?" / "What was the hardest part?"
+
+2.2 PRODUCT MANAGER INTERVIEWS
+────────────────────────────────
+
+Product Sense (most common):
+• "Design a new feature for Google Maps"
+• "How would you improve our product?"
+• Framework: User → Problem → Solution → Prioritize → Measure
+
+Analytical / Data:
+• SQL questions (GROUP BY, window functions, JOINs)
+• Metric questions: "DAU dropped 10% — walk me through your investigation"
+
+Behavioral:
+• Use STAR framework (Situation, Task, Action, Result)
+• Common topics: Prioritization, stakeholder management, handling disagreement, shipping under pressure
+
+2.3 BEHAVIORAL INTERVIEW (ALL ROLES)
+──────────────────────────────────────
+
+We evaluate for our values in every final round:
+• Ownership: "Tell me about a time you took initiative beyond your scope"
+• Transparency: "Describe a time you delivered bad news to a stakeholder"
+• Direct & Kind: "Give an example of giving difficult feedback"
+• Learn Fast: "Tell me about a significant mistake and what you learned"
+• Craft: "Describe something you built that you're most proud of"
+
+2.4 WHAT TO ASK YOUR INTERVIEWERS
+────────────────────────────────────
+
+Strong questions:
+• "What does success look like in the first 90 days for this role?"
+• "What's the biggest challenge the team is facing right now?"
+• "How do you handle disagreements about technical/product direction?"
+• "Can you walk me through a recent decision the team reversed and why?"
+
+Questions to avoid:
+• "What's the salary?" — Discuss with recruiter, not panelists
+• "How many vacation days do I get?" — Fine but poor impression in early rounds
+• "Is there remote flexibility?" — Ask the recruiter, not the hiring panel
+
+═══════════════════════════════════════════════════════
+PART 3: RECRUITER SCREENING RUBRIC (INTERNAL)
+═══════════════════════════════════════════════════════
+
+3.1 ENGINEERING ROLES — RESUME SCREENING CRITERIA
+────────────────────────────────────────────────────
+
+Score candidates 1–5 on each dimension:
+
+TECHNICAL DEPTH (1–5)
+• 5: Deep expertise in required stack; led large systems; quantified performance impact
+• 3: Solid foundation; used required technologies; contributions visible
+• 1: Vague or generic; tools listed without evidence of real usage
+
+IMPACT ORIENTATION (1–5)
+• 5: Every bullet has measurable outcomes (%, $, time, scale)
+• 3: Some impact metrics; roles are clear but depth moderate
+• 1: Task-oriented ("worked on", "helped with") — no outcomes
+
+SENIORITY SIGNAL (1–5)
+• 5: Clear progression; has led/mentored; owned production systems
+• 3: IC contributor; growing responsibility visible
+• 1: Unclear progression; short tenures with no narrative
+
+MINIMUM PASS SCORE: Average of 3.0+ to proceed to phone screen
+AUTO-ADVANCE SCORE: Average of 4.5+ (book interview directly)
+
+3.2 RED FLAGS TO WATCH
+───────────────────────
+• Unexplained 12+ month employment gaps
+• 3+ jobs in 3 years without clear narrative (serial job hopper)
+• Responsibilities that don't scale with stated seniority
+• Technologies listed that weren't used during stated employment periods
+• Zero quantified results across 5+ years of experience
+
+3.3 GREEN FLAGS (POSITIVE SIGNALS)
+────────────────────────────────────
+• Open source contributions (especially to recognizable projects)
+• Side projects with production users
+• Speaking at meetups or conferences
+• Technical blog or writing
+• Quick promotions within companies
+• Worked at companies with strong engineering culture (FAANG, strong startups)
+• Certifications that are recent and relevant

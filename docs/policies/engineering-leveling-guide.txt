@@ -1,0 +1,131 @@
+DOCUMENT: Engineering Leveling Guide & Compensation Bands
+AUDIENCE: Hiring Managers, Recruiters, HR Business Partners
+VERSION: 2025
+CONFIDENTIAL — Internal Use Only
+
+═══════════════════════════════════════════════════════
+ENGINEERING LEVELS OVERVIEW
+═══════════════════════════════════════════════════════
+
+LEVEL STRUCTURE
+───────────────
+L1 — Associate Engineer (0–1 year experience)
+L2 — Software Engineer I (1–3 years)
+L3 — Software Engineer II (3–5 years)
+L4 — Senior Engineer I (5–7 years)
+L5 — Senior Engineer II (7–10 years)         ← Most common senior hire
+L6 — Staff Engineer (10–14 years)
+L7 — Principal Engineer (14–18 years)
+L8 — Distinguished Engineer / Fellow (18+ years, company-wide impact)
+
+═══════════════════════════════════════════════════════
+LEVEL DEFINITIONS (ENGINEERING)
+═══════════════════════════════════════════════════════
+
+L4 — SENIOR ENGINEER I
+────────────────────────
+Scope: Owns a single feature area or service
+Impact: Delivers complex features independently with minimal guidance
+Technical: Proficient in primary stack; some breadth in adjacent technologies
+People: Reviews code; informally mentors 1–2 junior engineers
+Judgment: Makes good technical decisions in well-defined problem spaces
+Flag signal: Can be trusted to take a spec and deliver without daily check-ins
+
+L5 — SENIOR ENGINEER II
+────────────────────────
+Scope: Owns multiple services or a full product surface area
+Impact: Drives technical direction for a team of 5–8; ships high-complexity projects
+Technical: Deep expertise in 2–3 areas; understands full system architecture
+People: Formally mentors engineers; leads sprint planning; writes design docs
+Judgment: Identifies problems proactively; makes trade-off decisions independently
+Flag signal: Engineering team slows down significantly if this person is absent
+
+Difference L4 vs L5: L5 owns the WHAT as well as the HOW. L4 executes well; L5 defines.
+
+L6 — STAFF ENGINEER
+────────────────────
+Scope: Cross-team technical leadership (2–3 teams)
+Impact: Identifies and solves problems that weren't yet on the roadmap
+Technical: System-level thinking; defines architecture that outlasts projects
+People: Elevates engineering quality across the organization; runs tech reviews
+Judgment: Operates with ambiguity; builds organizational consensus
+Flag signal: Drives multi-quarter initiatives; influences how the whole org builds software
+
+L7 — PRINCIPAL ENGINEER
+────────────────────────
+Scope: Company-wide technical strategy
+Impact: Defines 2–3 year technical vision; often assigned to the hardest problems
+Technical: Deep expertise + breadth across systems, infra, product, and business
+People: Develops staff+ engineers; defines hiring bar
+Judgment: Operates like a business leader; understands cost, market, and user tradeoffs
+Flag signal: Fewer than 3 per 300-person engineering org; highly selective hire
+
+═══════════════════════════════════════════════════════
+COMPENSATION BANDS (INDIA — 2025)
+(Base salary in Indian Rupees per annum — CTC)
+═══════════════════════════════════════════════════════
+
+LEVEL     BAND MIN      BAND MID      BAND MAX      BONUS TARGET
+──────────────────────────────────────────────────────────────────
+L1         ₹8L           ₹10L          ₹12L          8%
+L2         ₹12L          ₹16L          ₹20L          8%
+L3         ₹18L          ₹23L          ₹28L          10%
+L4         ₹24L          ₹30L          ₹36L          10%
+L5         ₹30L          ₹38L          ₹46L          12%
+L6         ₹42L          ₹54L          ₹66L          15%
+L7         ₹60L          ₹80L          ₹1Cr          18%
+L8         ₹90L          ₹1.2Cr        ₹1.8Cr        20%
+
+COMPENSATION BANDS (US-REMOTE — 2025)
+(Total compensation in USD including base + bonus + equity annualized)
+
+LEVEL     TOTAL COMP RANGE (USD)
+────────────────────────────────
+L4         $120,000 – $155,000
+L5         $155,000 – $210,000
+L6         $210,000 – $290,000
+L7         $290,000 – $420,000
+L8         $420,000+
+
+Equity:
+• L1–L3: $10K–$30K grant (4-year vest)
+• L4–L5: $40K–$80K grant
+• L6: $100K–$200K grant
+• L7+: $250K–$600K grant + refreshers
+
+═══════════════════════════════════════════════════════
+LEVELING CALIBRATION GUIDE
+═══════════════════════════════════════════════════════
+
+When to offer L5 vs L6:
+• Offer L5 if: Candidate has deep expertise in one domain; has led projects; good judgment but limited org influence
+• Offer L6 if: Candidate has led cross-team initiatives; has architected systems at scale; elevated engineering quality across an org; references from staff+ peers confirm exceptional caliber
+
+Common leveling errors to avoid:
+1. Inflating for retention: Don't offer L6 for an L5 to close the deal — creates internal equity issues
+2. Deflating to save money: Don't offer L4 for clear L5 work — leads to quick departure
+3. Title inflation from FAANG: Some FAANG staff = L5 here; calibrate on scope, not title
+4. Recency bias: Evaluate pattern of performance over career, not just last 12 months
+
+Leveling disagreements:
+• Hiring manager and recruiter must align before extending offer
+• Disagreements escalate to HR BP → VP Engineering for final call
+• Document reasoning in ATS for every L6+ hire
+
+═══════════════════════════════════════════════════════
+PM LEVELING GUIDE
+═══════════════════════════════════════════════════════
+
+PM1 (Associate PM): 0–2 years. Executes well-defined projects. Close oversight.
+PM2 (PM): 2–5 years. Owns a product area. Sets roadmap with manager input.
+PM3 (Senior PM): 5–8 years. Owns a product surface. Independent roadmap authority.
+PM4 (Group PM / Lead): 8–12 years. Leads 2–3 PMs. Cross-functional product strategy.
+Director of PM: 12–15 years. Owns full product vertical. Manages team of PMs.
+VP of Product: Org-level product strategy. Reports to CPO.
+
+PM Compensation Bands (India, 2025):
+PM1: ₹14L – ₹18L
+PM2: ₹20L – ₹30L
+PM3: ₹28L – ₹40L
+PM4: ₹40L – ₹55L
+Director: ₹60L – ₹90L

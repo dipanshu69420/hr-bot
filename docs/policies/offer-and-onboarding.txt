@@ -1,0 +1,129 @@
+DOCUMENT: Offer Letter & Onboarding Process Guide
+VERSION: 2.1
+EFFECTIVE DATE: January 2025
+OWNER: People Operations
+
+═══════════════════════════════════════════════════════
+SECTION A: OFFER LETTER PROCESS
+═══════════════════════════════════════════════════════
+
+A1. OFFER COMPONENTS (Standard Full-Time)
+─────────────────────────────────────────
+Every offer letter includes:
+
+1. Base Salary (fixed, monthly)
+2. Performance Bonus (% of base, paid annually in April)
+3. ESOPs / Stock Options
+   • Vesting: 4-year schedule with 1-year cliff
+   • Grant date: First day of employment
+   • Strike price: Set at last valuation round
+4. Benefits (medical, dental, vision, term life)
+5. Leave entitlements (see below)
+6. Role details: Title, Level, Department, Reporting Manager, Start Date
+7. Work location and arrangement (hybrid / remote)
+8. Notice period: As per Indian labor law (typically 60–90 days at L4+)
+
+A2. OFFER VALIDITY
+──────────────────
+• Standard offer: Valid for 7 calendar days
+• Extension requests: Submit to hr@company.com with reason; approved at HR BP discretion
+• Counteroffers: We do not renegotiate after verbal acceptance
+
+A3. DOCUMENTS REQUIRED FROM CANDIDATE
+──────────────────────────────────────
+Submit to onboarding@company.com within 3 days of offer acceptance:
+□ Signed offer letter
+□ Aadhaar card (self-attested copy)
+□ PAN card
+□ Last 3 months' salary slips (from current employer)
+□ Offer letter / appointment letter from last employer
+□ Educational certificates (10th, 12th, graduation, post-grad)
+□ Passport-size photograph (digital, white background)
+□ Bank account details (cancelled cheque or bank statement)
+□ Previous employer relieving letter / resignation acceptance
+
+A4. SIGNING BONUS
+─────────────────
+Offered at HR discretion for senior hires or competitive situations:
+• Paid on Day 1 of joining
+• Clawback clause: 100% clawback if employee leaves within 12 months
+• 50% clawback if employee leaves within 12–18 months
+
+═══════════════════════════════════════════════════════
+SECTION B: PRE-JOINING EXPERIENCE
+═══════════════════════════════════════════════════════
+
+Between offer acceptance and Day 1:
+• Welcome email from HR within 24 hours of acceptance
+• Buddy assignment: A peer from the same team is assigned within 1 week
+• Pre-joining portal access: Candidate gets access to complete documentation, org chart, team FAQs
+• Pre-joining call: 30-min call with hiring manager 1 week before start date
+• Equipment dispatch: Laptop shipped 3–5 business days before start date
+• Day 1 schedule: Shared via email 3 days prior
+
+═══════════════════════════════════════════════════════
+SECTION C: ONBOARDING PROGRAM (First 90 Days)
+═══════════════════════════════════════════════════════
+
+C1. DAY 1 CHECKLIST
+────────────────────
+□ IT setup: Laptop, email (Google Workspace), Slack, GitHub, Jira
+□ HR paperwork: Policy acknowledgement, NDA, IP assignment
+□ System access provisioning (typically same day for standard access)
+□ Introduction to buddy and immediate team
+□ HR orientation: payroll, leave system, benefits enrollment
+
+C2. WEEK 1
+──────────
+• Company-wide orientation session (held every Monday for new joiners)
+• 1:1 with manager: Expectations, 30/60/90 day plan discussion
+• Team introduction call
+• Product demo walkthrough
+• Security & compliance training (mandatory, ~2 hours)
+
+C3. FIRST 30 DAYS
+─────────────────
+• Complete all mandatory training modules (compliance, security, DEI)
+• Ship at least one small contribution (code, doc, or analysis)
+• 1:1 check-in with HR BP
+• Benefits enrollment deadline: Day 30
+
+C4. 30–60 DAYS
+──────────────
+• Take ownership of a defined project or workstream
+• Participate in first team retrospective
+• 60-day check-in with manager: feedback, blockers, adjustments to 90-day plan
+
+C5. 60–90 DAYS
+──────────────
+• Deliver on at least one meaningful milestone
+• 90-day formal review: Self-assessment + manager assessment
+• Confirm probation period completion (standard: 3 months)
+• Long-term performance goals and OKRs finalized
+
+═══════════════════════════════════════════════════════
+SECTION D: LEAVE ENTITLEMENT
+═══════════════════════════════════════════════════════
+
+All full-time employees receive:
+• Earned Leave (EL): 15 days per year (prorated from joining date)
+• Sick Leave: 12 days per year (non-encashable)
+• Casual Leave: 6 days per year
+• Public Holidays: 10 days (gazetted + restricted, as per India HR calendar)
+• Maternity Leave: 26 weeks (as per Maternity Benefit Act 1961)
+• Paternity Leave: 10 days
+• Bereavement Leave: 5 days (immediate family)
+• Unpaid Leave: Approved at manager + HR discretion
+
+Carry-forward: Up to 30 days of EL can be carried into next year. Balance above 45 days is encashed in December.
+
+═══════════════════════════════════════════════════════
+SECTION E: PROBATION POLICY
+═══════════════════════════════════════════════════════
+
+• Standard probation: 3 months
+• Extended probation: Additional 3 months (max) if performance concerns identified
+• During probation: Notice period is 15 days (both sides)
+• Post-confirmation: Notice period per offer letter (typically 60–90 days)
+• Probation review: Formal meeting between employee and manager in Week 10–12
+• Confirmation letter: Issued within 1 week of successful completion

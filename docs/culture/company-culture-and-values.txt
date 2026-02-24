@@ -1,0 +1,130 @@
+DOCUMENT: Company Culture, Values & Work Environment
+AUDIENCE: All candidates and employees
+LAST UPDATED: January 2025
+
+═══════════════════════════════════════════════════════
+WHO WE ARE
+═══════════════════════════════════════════════════════
+
+We are a product-first technology company building tools that help teams work smarter. Founded in 2019, we've grown from 12 to 350+ employees across India and the US. We are Series C funded ($110M), profitable in our core business, and growing 80% year-over-year.
+
+Our mission: Make collaboration effortless for every team on earth.
+
+═══════════════════════════════════════════════════════
+OUR VALUES
+═══════════════════════════════════════════════════════
+
+1. OWNERSHIP
+   We expect every person — regardless of level — to act like an owner. That means flagging problems before they become crises, taking initiative without being asked, and following through on commitments. We don't say "that's not my job."
+
+2. TRANSPARENT BY DEFAULT
+   We share context liberally. Financials, roadmaps, mistakes, and strategy are shared openly with the team. We believe information asymmetry slows everyone down. Our all-hands meetings are unfiltered.
+
+3. DIRECT & KIND
+   We give feedback directly and early. Feedback is a gift — delivered with care, not criticism. We disagree in the room, not in Slack threads afterward.
+
+4. LEARN FAST, FAIL SMALL
+   We experiment constantly. We prefer 10 small bets over 1 big one. Failure from a thoughtful experiment is celebrated; failure from inaction is not.
+
+5. CRAFT MATTERS
+   We care deeply about quality — in code, design, writing, and communication. We don't ship things we're not proud of. Speed and quality are not opposites.
+
+═══════════════════════════════════════════════════════
+WORK ENVIRONMENT
+═══════════════════════════════════════════════════════
+
+WORK HOURS & FLEXIBILITY
+──────────────────────────
+• Core hours: 11:00 AM – 4:00 PM IST (all India teams)
+• Outside core hours: Fully flexible
+• We are async-first: Decisions don't wait for meetings; meetings have agendas
+• Average meeting load: 6–8 hours/week (we actively track and reduce this)
+
+REMOTE WORK POLICY
+────────────────────
+• Hybrid roles (Bangalore): 3 days in office (Monday, Wednesday, Thursday)
+• Fully remote roles: Available for L5+ in Engineering and Data teams
+• Remote employees: Quarterly travel to office for team events (flights + hotel covered)
+• Home office stipend: ₹50,000 one-time setup + ₹3,000/month internet & electricity
+
+OFFICE ENVIRONMENT (Bangalore HQ)
+────────────────────────────────────
+• Location: Koramangala, Bangalore (5 min from Jyothi Nivas College metro)
+• Facilities: Standing desks, phone booths, collaboration zones, gaming room
+• Food: Catered lunch Monday–Friday; stocked pantry with snacks and beverages
+• Amenities: Gym (on-site), indoor cricket net, meditation room
+• Commute: Cab reimbursement up to ₹3,000/month OR company shuttle on select routes
+
+═══════════════════════════════════════════════════════
+DEI — DIVERSITY, EQUITY & INCLUSION
+═══════════════════════════════════════════════════════
+
+We are committed to building a team that reflects the full diversity of the world.
+
+Current stats (Jan 2025):
+• 38% of total employees identify as women
+• 31% of L5+ roles held by women
+• 22% of leadership team are women
+• 12 nationalities represented
+
+Active programs:
+• Women in Tech mentorship program (cohort of 20, twice a year)
+• ERGs: WIT (Women in Tech), Pride@Company, Parents@Company
+• Blind resume screening for all roles with 10+ applicants
+• Unconscious bias training: Mandatory for all interviewers
+
+Our goal: 50% gender parity at all levels by 2026.
+
+═══════════════════════════════════════════════════════
+LEARNING & DEVELOPMENT
+═══════════════════════════════════════════════════════
+
+We invest heavily in your growth:
+
+• Learning Budget: ₹2,00,000 / $2,500 per year per employee
+  Use for: Online courses, books, certifications, conferences
+  Approved platforms: Coursera, Udemy, O'Reilly, A Cloud Guru, any relevant platform
+
+• Internal Learning:
+  - Monthly "Tech Talks" (internal + guest speakers)
+  - Book clubs (one per team, quarterly)
+  - Shadowing program (spend a day with any team)
+
+• Conference Support:
+  - 1 major conference/year fully covered (travel + ticket)
+  - Speaker submissions actively encouraged
+
+• Promotion Cycles:
+  - Formal review in April and October
+  - Clear, written leveling criteria for every role
+  - Average time to L5 from L4: 18–24 months for high performers
+
+═══════════════════════════════════════════════════════
+TEAM CULTURE DETAILS
+═══════════════════════════════════════════════════════
+
+How we work:
+• Planning: 6-week cycles (not quarterly). Ship, learn, adjust.
+• Retros: Every team does a retrospective every cycle
+• Documentation: We write things down. Decisions, designs, post-mortems
+• Slack norms: Async by default; no expectation to respond outside working hours
+• No-meeting Wednesdays (optional per team, widely adopted by engineering)
+
+Social events:
+• Annual offsite: 3-day company retreat (last one was Coorg, Karnataka)
+• Quarterly team outings (dinner, bowling, escape rooms — team decides)
+• Friday 5pm virtual coffee roulette (optional, ~40% participation)
+• Diwali, New Year, and milestone celebration events
+
+Pet-friendly: The Bangalore office is pet-friendly on Fridays.
+
+═══════════════════════════════════════════════════════
+WHAT EMPLOYEES SAY
+═══════════════════════════════════════════════════════
+
+From our last internal engagement survey (Dec 2024, 89% response rate):
+• 91% say "I'm proud to work here"
+• 87% say "My manager gives me clear feedback"
+• 84% say "I feel included and respected"
+• 78% say "I have what I need to do my best work"
+• eNPS (Employee Net Promoter Score): +62 (industry benchmark: +30)

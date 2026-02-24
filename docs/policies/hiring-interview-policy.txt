@@ -1,0 +1,154 @@
+DOCUMENT: HR Hiring & Interview Policy
+VERSION: 3.2
+EFFECTIVE DATE: January 1, 2025
+OWNER: People Operations Team
+APPLIES TO: All employees involved in hiring decisions
+
+═══════════════════════════════════════════════════════
+1. HIRING PHILOSOPHY
+═══════════════════════════════════════════════════════
+
+We hire for potential, values alignment, and demonstrated impact — not just pedigree or credentials. Every hiring decision must be:
+
+• Objective: Based on structured rubrics, not gut feel
+• Equitable: Every candidate evaluated against the same criteria
+• Transparent: Candidate notified of outcome within 5 business days of final round
+• Legal: Compliant with Indian labor law and equal opportunity standards
+
+═══════════════════════════════════════════════════════
+2. APPROVED INTERVIEW ROUNDS
+═══════════════════════════════════════════════════════
+
+Maximum interview rounds per level:
+• Intern / Fresher (L1–L2): Up to 3 rounds
+• Mid-level (L3–L4): Up to 4 rounds
+• Senior (L5–L6): Up to 5 rounds
+• Staff / Principal (L7+): Up to 6 rounds
+• Director and above: 6 rounds + skip-level
+
+Total interview time per candidate must not exceed 8 hours.
+Exceptions require VP-People approval.
+
+═══════════════════════════════════════════════════════
+3. STRUCTURED INTERVIEW REQUIREMENTS
+═══════════════════════════════════════════════════════
+
+All interviews must:
+• Use pre-defined rubrics tied to the JD (available in Greenhouse)
+• Ask the same core questions to all candidates for a role
+• Provide written feedback within 24 hours of the interview
+• Not include questions about: marital status, family plans, religion, caste, age, or nationality
+
+Every panel must have at least one trained interviewer (certified via our Interview Training Program).
+
+Unconscious Bias:
+• Resume review must be done without viewing names (blind screening) for roles with 10+ applicants
+• Interview panels must include gender and background diversity where possible
+
+═══════════════════════════════════════════════════════
+4. BACKGROUND VERIFICATION POLICY
+═══════════════════════════════════════════════════════
+
+Background checks are mandatory for all full-time hires. Conducted by our third-party vendor (AuthBridge) after offer acceptance.
+
+Verification includes:
+• Identity verification (Aadhaar / PAN)
+• Education verification (last degree)
+• Previous employment verification (last 3 employers)
+• Criminal record check (national database)
+• Reference checks (2 professional references)
+
+Timeline: 5–7 business days after candidate submits documents.
+Employment start is conditional on clean BGV.
+
+Discrepancies:
+• Minor (typo in dates, title mismatch): HR resolves directly with candidate
+• Major (fake degree, undisclosed employment): Offer rescinded; flagged for internal records
+
+═══════════════════════════════════════════════════════
+5. DIVERSITY & INCLUSION REQUIREMENTS
+═══════════════════════════════════════════════════════
+
+We are an equal opportunity employer committed to building a diverse workforce.
+
+Mandatory requirements for roles with 5+ applicants:
+• At least 30% of shortlisted candidates must be women
+• At least one candidate from a non-metro city must be considered
+• For L5+ roles: diversity slate rule — panel must approve reasons for all-similar panels
+
+Annual DEI targets are tracked at department level and reported to leadership.
+
+Referral bonuses are equal across all candidates; no enhanced referral for demographic filters.
+
+═══════════════════════════════════════════════════════
+6. OFFER APPROVAL MATRIX
+═══════════════════════════════════════════════════════
+
+Offer level         Approvals required
+─────────────────────────────────────────────────────
+L1–L4              Hiring Manager + HR Business Partner
+L5–L6              Above + VP of Department
+L7 (Staff+)        Above + CPO/CTO
+Director+          CEO + Board approval
+
+Compensation exceptions (above band):
+• >10% above band max: VP approval required
+• >20% above band max: C-suite approval required
+• Equity exceptions: Compensation Committee approval
+
+Off-cycle offers outside approved headcount: Requires CFO sign-off.
+
+═══════════════════════════════════════════════════════
+7. CANDIDATE EXPERIENCE STANDARDS
+═══════════════════════════════════════════════════════
+
+• Recruiter response to all applications: within 5 business days
+• Interview feedback shared with candidate: within 3 business days
+• Offer valid for: 7 calendar days (extensions require HR approval)
+• Rejections must include brief feedback (1–2 sentences minimum)
+
+Candidates who reach Round 3 or beyond are entitled to a 15-minute debrief call with the recruiter if requested.
+
+═══════════════════════════════════════════════════════
+8. REHIRE POLICY
+═══════════════════════════════════════════════════════
+
+Former employees ("boomerangs") are eligible for rehire if:
+• They left in good standing (no PIP, no misconduct)
+• Minimum 6-month gap since departure
+• Same hiring process applies (no exceptions to rounds)
+• Previous tenure considered for level and compensation benchmarking
+
+Rehires retain original equity cliff credit if rejoining within 18 months.
+
+═══════════════════════════════════════════════════════
+9. REFERRAL POLICY
+═══════════════════════════════════════════════════════
+
+Employee Referral Bonus:
+• L1–L4 hire: ₹25,000 paid after 3-month retention
+• L5–L6 hire: ₹50,000 paid after 3-month retention
+• L7+ hire: ₹75,000 paid after 6-month retention
+
+Process:
+1. Referring employee submits referral via HR portal (Greenhouse)
+2. Candidate applies normally via career page
+3. Referral is tagged; recruiter fast-tracks review within 3 business days
+4. If hired, referral bonus processed in the next payroll cycle after milestone
+
+Note: Referral bonus is taxable as income per Indian tax law.
+
+═══════════════════════════════════════════════════════
+10. INTERNAL TRANSFERS & PROMOTIONS
+═══════════════════════════════════════════════════════
+
+Internal candidates applying to open roles:
+• Must have been in current role for minimum 12 months
+• Must have a "Meets Expectations" or higher in last review
+• Hiring manager must inform current manager before extending offer
+• No full interview loop required — shortlisted for panel interview directly
+
+Promotions (non-hiring):
+• Annual promotion cycle in April and October
+• Require manager nomination + HR calibration
+• L4→L5 and above require peer panel review
